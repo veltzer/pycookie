@@ -11,8 +11,7 @@ from pycookie.static import APP_NAME, DESCRIPTION, VERSION_STR
 
 @register_endpoint(
     description="dump cookies",
-    configs=[
-    ],
+    configs=[],
 )
 def dump_cookies() -> None:
     cj = browsercookie.firefox()
